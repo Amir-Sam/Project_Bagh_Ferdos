@@ -1,0 +1,8 @@
+body{
+    background: red;
+}
+.img-class{
+    border: 1px solid black ;
+    width: 200px;
+    height: 200px;
+}
